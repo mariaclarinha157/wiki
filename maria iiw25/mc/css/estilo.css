@@ -1,0 +1,94 @@
+#container {
+  display: flex;
+  flex-direction: column;
+  /* Empilha os elementos verticalmente */
+}
+
+header,
+footer {
+  background-color: #f0f0f0;
+  padding: 10px;
+  text-align: center;
+  font-family: 'montserrat';
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  /*Permite que o conteúdo principal ocupe o espaço restante */
+}
+
+.column {
+  padding: 10px;
+ 
+}
+
+.left {
+  flex: 2;
+  /*Ajusta a largura da coluna esquerda */
+}
+
+.center {
+  flex: 5;
+  /*Ajusta a largura da coluna central */
+}
+
+.right {
+  padding: 30px;
+ margin: 20px;
+  flex: 1;
+  /*Ajusta a largura da coluna direita */
+}
+
+.borda{
+  padding: 15px 15px 15px;
+  border: 1px solid black;
+  margin-top: 15px;
+}
+#borda{
+  padding: 5px;
+ border: 1px solid black;
+ width: 250px;
+}
+img {
+  height: 400px;
+}
+
+.nobel {
+border-left: 4px solid rgb(109, 109, 109);
+  margin: auto;
+  width: 500px;
+  background-color: rgb(180, 180, 180);
+}
+
+h1 {
+  font-family: serif;
+}
+
+p {
+  font-family: sans-serif;
+  font-size: small;
+  text-align: justify;
+  line-height: 1.5;
+}
+.menu-fixo{
+  background-color: #dddcdc;
+  position: fixed;
+  line-height: 2.0;
+  margin-top: -100px;
+}
+
+#lattes{
+  height: 250px;
+}
+#Lopes{
+  float: left;
+height: 150px;
+}
+#ref{
+  column-count: 2;
+  column-gap: 30px;
+}
+footer{
+  height: 40px;
+}
